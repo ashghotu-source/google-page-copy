@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+.google-navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px 10px;
+  gap:20px
+}
+
+.google-navbar a {
+  text-decoration: none;
+  color: #424447;
+  font-family: Arial sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.google-navbar a:hover {
+  text-decoration: underline;
+}
+
+.icon, .profile-user {
+  width: 32px;
+  border-radius: 50%;
+  padding: 2px;
+  cursor: pointer;
+  
+}
+.icon:hover {
+opacity: 0.7;
+transition: 0.15s;
+}
+.left-icon {
+  width: 25px;
+  position: absolute;
+  top: 13px;
+  left: 15px;
+  opacity: 0.7;
+}
+.search-icon-img-mic {
+  position: absolute;
+  width: 25px;
+  top: 13px;
+  right: 60px;
+}
+.search-icon-img-cam {
+  position: absolute;
+  width: 25px;
+  top: 13px;
+  right: 25px;
+}
+
+.search-container {
+  margin-top: 80px;
+
+}
+.google-logo-img {
+  display: block;
+  margin: 0 auto;
+}
+.search-bar {
+  width: 750px;
+  margin: 40px auto;
+  position: relative;
+  
+}
+.search-long {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 15px;
+  font-size: 15px;
+  border-radius: 50px;
+  outline: none;
+  box-shadow: 4px 2px 7px rgba(128, 128, 128, 0.625);
+  padding-left: 50px;
+}
+
+button {
+  width: 180px;
+  height: 30px;
+  border-radius: 25px;
+  
+  border: 0px solid #ddd;
+  background-color: #d3e3fdff;
+  color: #041e49ff;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+  transition: 0.15s;
+
+}
+button:hover {
+  background-color: rgb(192, 207, 235);
+}
+.google-button {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+ 
+ 
